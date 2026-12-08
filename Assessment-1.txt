@@ -1,0 +1,78 @@
+Assessment:
+
+1. What is the difference between a "Freestyle Project" and a "Pipeline" in Jenkins?
+A) Pipelines are older and deprecated; Freestyle is preferred.
+B) Freestyle projects are defined via the UI, while Pipelines are defined as code (Jenkinsfile).
+C) There is no difference; they are the same thing.
+D) Freestyle projects are only for Java, Pipelines are for Python.
+
+2. What is the purpose of a "Webhook" in the context of Jenkins and Git?
+A) To manually trigger a build.
+B) To automatically trigger a Jenkins job when a developer pushes code to the Git repository.
+C) To secure the connection between Jenkins and Git.
+D) To deploy code to Kubernetes.
+
+3. You are in the middle of a complex rebase (git rebase main). The rebase stops due to a merge conflict. After resolving the conflict in your file, what is the correct next command to continue the rebase process?
+A) git commit -m "Fixed conflict"
+B) git merge --continue
+C) git rebase --continue
+D) git push --force
+
+4. A developer accidentally committed a sensitive API key into the repository and pushed it to the remote main branch. 5 other developers have already pulled and committed new work on top of that commit. What is the SAFEST and most correct way to remove the secret from the repository history without destroying everyone else's work?
+A) git reset --hard HEAD~1 followed by git push --force
+B) git revert <commit-hash> and instruct everyone to rebase their branches onto the new revert commit.
+C) git filter-branch --tree-filter 'rm -f secrets.txt' HEAD followed by git push --force-with-lease
+D) Delete the file manually in a new commit and push normally.
+
+5. You are working on a feature branch. Meanwhile, your colleague force-pushed to the shared develop branch, rewriting its history. When you run git pull, you get the error: "fatal: refusing to merge unrelated histories". What is the most appropriate course of action to realign your branch with the new remote develop?
+A) Add --allow-unrelated-histories to your merge command.
+B) Run git fetch --all followed by git reset --hard origin/develop (after discarding your local changes).
+C) Run git pull --rebase to reapply your commits on top of the new remote history.
+D) Delete your local branch and clone the repository again.
+
+6. What is the fundamental unit of deployment and scheduling in Kubernetes?
+A) Node
+B) Pod
+C) Cluster
+D) Service
+
+7. Write the pipeline format of jenkins with 4 stages scan, build , test and deploy ?
+
+8. write the cron for today at the time of the exam ?
+
+9. what does the mvn clean package command do ?
+
+Git Hands-on Practice – VS Code
+Page 1 – Tasks
+
+1. Repository Setup
+• Create a folder named GitHandsOn and open it in VS Code.
+• Initialize it as a Git repository, check the status, and configure Git username/email if required.
+
+2. Create & Commit Files
+• Create README.md with some content. Check status, stage it, create the first commit, and view commit history.
+
+3. Modify & Track Changes
+• Modify README.md. Check status and view the exact difference. Stage and commit the change, then view history.
+
+4. Multiple Files & Staging
+• Create index.html and app.js. Commit both. Modify both, stage only index.html, verify app.js is unstaged, and commit.
+
+5. Branching
+• Create and switch to feature/login. Add login.txt and commit. Create feature/register. Switch between branches and list local branches.
+
+6. Merge
+• On feature/login make another change and commit. Switch to main and merge feature/login into main. Verify the history.
+
+7. Remote Repository
+• Create an empty GitHub repository. Add it as remote, verify the remote URL, push main, create and push a new branch, and check remote branches.
+
+8. Pull & Fetch
+• Make a change from GitHub. Fetch changes, inspect differences, then pull the changes into the local branch.
+
+9. Undo Changes
+• Modify a file without committing and discard it. Stage another modification and unstage it. Make a commit and undo the commit while keeping the changes. Identify restore vs reset vs revert.
+
+10. Final Challenge
+• Create feature/profile with at least 3 commits. Push it, create a PR to main, merge it, update local main, delete local and remote feature branches, and verify the repository is clean.
+
